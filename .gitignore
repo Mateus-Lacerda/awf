@@ -1,0 +1,6 @@
+.build/
+.build-local/
+.swiftpm/
+DerivedData/
+*.md
+!README.md
