@@ -4,6 +4,13 @@
 
 awf is a cute dog that monitors your typing-speed in MacOs. It runs from the menu bar, listens to global key events through `CGEventTap`, and shows live `WPM`, `Raw WPM`, `Accuracy`, and `Consistency` in a popover.
 
+## Demo
+
+
+https://github.com/user-attachments/assets/3d5ab981-fe7f-4c83-8a87-2b409e724dd7
+
+
+
 ## Current behavior
 
 - Runs as a menu bar utility without a Dock icon.
